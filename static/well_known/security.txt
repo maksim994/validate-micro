@@ -1,0 +1,6 @@
+# RFC 9116 — https://www.rfc-editor.org/rfc/rfc9116.html
+# Замените контакты на реальные перед продакшеном.
+
+Contact: mailto:security@example.com
+Preferred-Languages: ru, en
+Canonical: https://example.com/.well-known/security.txt

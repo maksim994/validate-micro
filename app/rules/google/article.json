@@ -1,0 +1,5 @@
+{
+  "types": ["Article", "NewsArticle", "BlogPosting"],
+  "required": ["headline", "image", "datePublished", "author"],
+  "recommended": ["publisher"]
+}

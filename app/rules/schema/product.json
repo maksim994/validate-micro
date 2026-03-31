@@ -1,0 +1,5 @@
+{
+  "types": ["Product"],
+  "required": ["name", "image", "offers"],
+  "recommended": ["description", "sku", "brand"]
+}

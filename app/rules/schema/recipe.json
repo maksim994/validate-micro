@@ -1,0 +1,5 @@
+{
+  "types": ["Recipe"],
+  "required": ["name", "image"],
+  "recommended": ["recipeIngredient", "recipeInstructions", "author"]
+}
